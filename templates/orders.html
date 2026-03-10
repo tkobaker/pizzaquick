@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>注文一覧</title>
+</head>
+<body>
+
+<h1>注文一覧</h1>
+
+<table border="1">
+<tr>
+<th>ID</th>
+<th>商品名</th>
+<th>価格</th>
+<th>数量</th>
+<th>合計金額</th>
+<th>注文時間</th>
+</tr>
+
+{% for order in orders %}
+<tr>
+<td>{{ order["id"] }}</td>
+<td>{{ order["pizza_name"] }}</td>
+<td>{{ order["price"] }}円</td>
+<td>{{ order["quantity"] }}</td>
+<td>{{ order["total_price"] }}円</td>
+<td>{{ order["order_time"] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<h2>注文総合計: {{ total }}円</h2>
+
+<p><a href="/">メニューへ戻る</a></p>
+
+</body>
+</html>

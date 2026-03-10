@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>注文</title>
+</head>
+<body>
+
+<h1>{{ pizza.name }} の注文</h1>
+
+<p>価格: {{ pizza.price }}円</p>
+
+<form method="post">
+
+数量
+<input type="number" name="quantity" value="1" min="1">
+
+<input type="submit" value="注文する">
+
+</form>
+
+<a href="/orders">注文一覧</a>
+
+<p><a href="/">メニューへ戻る</a></p>
+
+</body>
+</html>
